@@ -1,0 +1,197 @@
+Item,Descripcion,Marca,Modelo,Cilindraje,Ubicación,Cantidad,Precio,Intervalo de Cambio (km)
+1001,Aceite Sintético 5W-30 Galón,Mannol,Groove|Soluto|Sail|Versa|Accent|Picanto|Yaris|2008|Onix|Spark|Rio|Stonic|Aveo|Tiida|Kicks|Creta|Grand i10|Sentra,N/A,Bodega A-1,100,45.00,10000
+1002,Aceite Semi-sintético 5W-30 Galón,ACDelco,Groove|Soluto|Sail|Accent|Picanto|Yaris|2008|Onix|Spark|Rio|Stonic|Aveo|Tiida|Kicks|Creta|Grand i10|Sentra,N/A,Bodega A-1,150,28.00,5000
+1003,Aceite Sintético 5W-40 Galón,Mannol,Sportage|Duster|Tucson ix35|Sportage R|Santa Fe,N/A,Bodega A-2,70,47.00,10000
+1004,Aceite Semi-sintético 10W-40 Galón,ACDelco,Duster|Tucson ix35|Sportage R|Santa Fe,N/A,Bodega A-2,80,29.00,5000
+1005,Aceite Sintético 5W-30 (Diesel) Galón,Mannol,D-Max|Frontier,N/A,Bodega A-3,50,48.00,10000
+1006,Aceite Semi-sintético 10W-40 (Diesel) Galón,ACDelco,D-Max|Frontier,N/A,Bodega A-3,80,30.00,5000
+1007,Filtro de Aceite Premium,Advance,Chevrolet D-Max (19-24),2.5L,Bodega B-1,80,14.50,10000
+1008,Filtro de Aceite Estándar,Sinofil,Chevrolet D-Max (19-24),2.5L,Bodega B-1,120,8.00,5000
+1009,Filtro de Aire,Advance,Chevrolet D-Max (19-24),2.5L,Bodega C-1,60,15.00,10000
+1010,Filtro de Cabina,Advance,Chevrolet D-Max (19-24),2.5L,Bodega C-1,40,12.00,10000
+1011,Filtro de Combustible (Diesel),Advance,Chevrolet D-Max (19-24),2.5L,Bodega C-2,50,22.00,10000
+1012,Pastillas Delanteras Cerámica,Kashima,Chevrolet D-Max (19-24),2.5L,Bodega F-1,45,75.00,50000-100000
+1013,Pastillas Delanteras Carbón,Kashima,Chevrolet D-Max (19-24),2.5L,Bodega F-1,60,40.00,25000-50000
+1014,Pastillas Posteriores Cerámica,Kashima,Chevrolet D-Max (19-24),2.5L,Bodega F-2,30,65.00,50000-100000
+1015,Pastillas Posteriores Carbón,Kashima,Chevrolet D-Max (19-24),2.5L,Bodega F-2,50,35.00,25000-50000
+1016,Discos de Freno Delanteros (Par),TRW,Chevrolet D-Max (19-24),2.5L,Bodega D-1,20,110.00,50000-100000
+1017,Discos de Freno Delanteros (Par),Kashima,Chevrolet D-Max (19-24),2.5L,Bodega D-1,20,85.00,25000-50000
+1018,Discos de Freno Posteriores (Par),TRW,Chevrolet D-Max (19-24),2.5L,Bodega D-2,15,100.00,50000-100000
+1019,Discos de Freno Posteriores (Par),Kashima,Chevrolet D-Max (19-24),2.5L,Bodega D-2,15,80.00,25000-50000
+1020,Filtro de Aceite Premium,Advance,Chevrolet Groove (21-24),1.5L,Bodega B-3,60,13.00,10000
+1021,Filtro de Aceite Estándar,Sinofil,Chevrolet Groove (21-24),1.5L,Bodega B-3,90,7.50,5000
+1022,Filtro de Aire,Advance,Chevrolet Groove (21-24),1.5L,Bodega C-5,70,14.00,10000
+1023,Filtro de Cabina,Advance,Chevrolet Groove (21-24),1.5L,Bodega C-5,50,11.50,10000
+1024,Filtro de Combustible (Gasolina),Advance,Chevrolet Groove (21-24),1.5L,Bodega C-6,40,19.00,10000
+1025,Pastillas Delanteras Cerámica,Kashima,Chevrolet Groove (21-24),1.5L,Bodega F-4,40,68.00,50000-100000
+1026,Pastillas Delanteras Carbón,Kashima,Chevrolet Groove (21-24),1.5L,Bodega F-4,60,33.00,25000-50000
+1027,Pastillas Posteriores Cerámica,Kashima,Chevrolet Groove (21-24),1.5L,Bodega F-5,30,55.00,50000-100000
+1028,Pastillas Posteriores Carbón,Kashima,Chevrolet Groove (21-24),1.5L,Bodega F-5,45,28.00,25000-50000
+1029,Discos de Freno Delanteros (Par),TRW,Chevrolet Groove (21-24),1.5L,Bodega D-3,20,95.00,50000-100000
+1030,Discos de Freno Delanteros (Par),Kashima,Chevrolet Groove (21-24),1.5L,Bodega D-3,20,75.00,25000-50000
+1031,Discos de Freno Posteriores (Par),TRW,Chevrolet Groove (21-24),1.5L,Bodega D-4,15,85.00,50000-100000
+1032,Discos de Freno Posteriores (Par),Kashima,Chevrolet Groove (21-24),1.5L,Bodega D-4,15,65.00,25000-50000
+1033,Filtro de Aceite Premium,Advance,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega B-4,65,14.00,10000
+1034,Filtro de Aceite Estándar,Sinofil,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega B-4,95,8.00,5000
+1035,Filtro de Aire,Advance,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega C-7,55,16.00,10000
+1036,Filtro de Cabina,Advance,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega C-7,45,13.00,10000
+1037,Filtro de Combustible (Gasolina),Advance,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega C-8,35,20.00,10000
+1038,Pastillas Delanteras Cerámica,Kashima,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega F-6,50,80.00,50000-100000
+1039,Pastillas Delanteras Carbón,Kashima,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega F-6,60,42.00,25000-50000
+1040,Pastillas Posteriores Cerámica,Kashima,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega F-7,40,70.00,50000-100000
+1041,Pastillas Posteriores Carbón,Kashima,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega F-7,50,36.00,25000-50000
+1042,Discos de Freno Delanteros (Par),TRW,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega D-5,25,120.00,50000-100000
+1043,Discos de Freno Delanteros (Par),Kashima,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega D-5,25,95.00,25000-50000
+1044,Discos de Freno Posteriores (Par),TRW,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega D-6,20,105.00,50000-100000
+1045,Discos de Freno Posteriores (Par),Kashima,Kia Sportage (18-23)|Hyundai Santa Fe (18-23),2.0L/2.4L,Bodega D-6,20,80.00,25000-50000
+1046,Filtro de Aceite Premium,Advance,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega B-6,60,13.00,10000
+1047,Filtro de Aceite Estándar,Sinofil,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega B-6,80,7.50,5000
+1048,Filtro de Aire,Advance,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega C-11,70,14.00,10000
+1049,Filtro de Cabina,Advance,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega C-11,50,12.00,10000
+1050,Filtro de Combustible (Gasolina),Advance,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega C-12,40,18.00,10000
+1051,Pastillas Delanteras Cerámica,Kashima,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega F-9,50,62.00,50000-100000
+1052,Pastillas Delanteras Carbón,Kashima,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega F-9,70,31.00,25000-50000
+1053,Discos de Freno Delanteros (Par),TRW,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega D-7,25,88.00,50000-100000
+1054,Discos de Freno Delanteros (Par),Kashima,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega D-7,25,70.00,25000-50000
+1055,Zapatas Posteriores (Juego),Kashima,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega F-10,40,40.00,25000-50000
+1056,Tambores de Freno (Par),TRW,Nissan Versa (17-22)|Nissan Kicks (18-23),1.6L,Bodega D-8,20,90.00,50000-100000
+1057,Filtro de Aceite Premium,Advance,Toyota Yaris (18-23),1.5L,Bodega B-9,60,13.50,10000
+1058,Filtro de Aceite Estándar,Sinofil,Toyota Yaris (18-23),1.5L,Bodega B-9,80,8.00,5000
+1059,Filtro de Aire,Advance,Toyota Yaris (18-23),1.5L,Bodega C-17,70,14.50,10000
+1060,Filtro de Cabina,Advance,Toyota Yaris (18-23),1.5L,Bodega C-17,50,12.50,10000
+1061,Filtro de Combustible (Gasolina),Advance,Toyota Yaris (18-23),1.5L,Bodega C-18,40,19.00,10000
+1062,Pastillas Delanteras Cerámica,Kashima,Toyota Yaris (18-23),1.5L,Bodega F-12,50,65.00,50000-100000
+1063,Pastillas Delanteras Carbón,Kashima,Toyota Yaris (18-23),1.5L,Bodega F-12,70,32.00,25000-50000
+1064,Discos de Freno Delanteros (Par),TRW,Toyota Yaris (18-23),1.5L,Bodega D-10,25,90.00,50000-100000
+1065,Discos de Freno Delanteros (Par),Kashima,Toyota Yaris (18-23),1.5L,Bodega D-10,25,70.00,25000-50000
+1066,Zapatas Posteriores (Juego),Kashima,Toyota Yaris (18-23),1.5L,Bodega F-13,40,42.00,25000-50000
+1067,Tambores de Freno (Par),TRW,Toyota Yaris (18-23),1.5L,Bodega D-11,20,95.00,50000-100000
+1068,Filtro de Aceite Premium,Advance,Renault Duster (17-22),2.0L,Bodega B-10,60,14.00,10000
+1069,Filtro de Aceite Estándar,Sinofil,Renault Duster (17-22),2.0L,Bodega B-10,80,8.50,5000
+1070,Filtro de Aire,Advance,Renault Duster (17-22),2.0L,Bodega C-19,70,15.00,10000
+1071,Filtro de Cabina,Advance,Renault Duster (17-22),2.0L,Bodega C-19,50,13.00,10000
+1072,Filtro de Combustible (Gasolina),Advance,Renault Duster (17-22),2.0L,Bodega C-20,40,18.50,10000
+1073,Pastillas Delanteras Cerámica,Kashima,Renault Duster (17-22),2.0L,Bodega F-14,50,70.00,50000-100000
+1074,Pastillas Delanteras Carbón,Kashima,Renault Duster (17-22),2.0L,Bodega F-14,70,35.00,25000-50000
+1075,Discos de Freno Delanteros (Par),TRW,Renault Duster (17-22),2.0L,Bodega D-12,25,100.00,50000-100000
+1076,Discos de Freno Delanteros (Par),Kashima,Renault Duster (17-22),2.0L,Bodega D-12,25,80.00,25000-50000
+1077,Zapatas Posteriores (Juego),Kashima,Renault Duster (17-22),2.0L,Bodega F-15,40,45.00,25000-50000
+1078,Tambores de Freno (Par),TRW,Renault Duster (17-22),2.0L,Bodega D-13,20,110.00,50000-100000
+1079,Filtro de Aceite Premium,Advance,Peugeot 2008 (17-22),1.6L,Bodega B-11,50,14.50,10000
+1080,Filtro de Aceite Estándar,Sinofil,Peugeot 2008 (17-22),1.6L,Bodega B-11,70,9.00,5000
+1081,Filtro de Aire,Advance,Peugeot 2008 (17-22),1.6L,Bodega C-21,60,15.50,10000
+1082,Filtro de Cabina,Advance,Peugeot 2008 (17-22),1.6L,Bodega C-21,50,13.50,10000
+1083,Filtro de Combustible (Gasolina),Advance,Peugeot 2008 (17-22),1.6L,Bodega C-22,40,19.50,10000
+1084,Pastillas Delanteras Cerámica,Kashima,Peugeot 2008 (17-22),1.6L,Bodega F-16,50,72.00,50000-100000
+1085,Pastillas Delanteras Carbón,Kashima,Peugeot 2008 (17-22),1.6L,Bodega F-16,70,36.00,25000-50000
+1086,Pastillas Posteriores Cerámica,Kashima,Peugeot 2008 (17-22),1.6L,Bodega F-17,40,60.00,50000-100000
+1087,Pastillas Posteriores Carbón,Kashima,Peugeot 2008 (17-22),1.6L,Bodega F-17,50,30.00,25000-50000
+1088,Discos de Freno Delanteros (Par),TRW,Peugeot 2008 (17-22),1.6L,Bodega D-14,25,105.00,50000-100000
+1089,Discos de Freno Delanteros (Par),Kashima,Peugeot 2008 (17-22),1.6L,Bodega D-14,25,85.00,25000-50000
+1090,Discos de Freno Posteriores (Par),TRW,Peugeot 2008 (17-22),1.6L,Bodega D-15,20,95.00,50000-100000
+1091,Discos de Freno Posteriores (Par),Kashima,Peugeot 2008 (17-22),1.6L,Bodega D-15,20,75.00,25000-50000
+1092,Filtro de Aceite Premium,Advance,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega B-5,60,12.50,10000
+1093,Filtro de Aceite Estándar,Sinofil,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega B-5,75,7.00,5000
+1094,Filtro de Aire,Advance,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega C-9,65,13.50,10000
+1095,Filtro de Cabina,Advance,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega C-9,55,11.50,10000
+1096,Filtro de Combustible (Gasolina),Advance,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega C-10,45,17.00,10000
+1097,Pastillas Delanteras Cerámica,Kashima,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega F-8,45,60.00,50000-100000
+1098,Pastillas Delanteras Carbón,Kashima,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega F-8,65,30.00,25000-50000
+1099,Discos de Freno Delanteros (Par),TRW,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega D-16,25,85.00,50000-100000
+1100,Discos de Freno Delanteros (Par),Kashima,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega D-16,25,65.00,25000-50000
+1101,Zapatas Posteriores (Juego),Kashima,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega F-18,50,35.00,25000-50000
+1102,Tambores de Freno (Par),TRW,Chevrolet Sail (15-24)|Chevrolet Onix (15-24),1.2L/1.4L,Bodega D-17,25,80.00,50000-100000
+1103,Filtro de Aceite Premium,Advance,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega B-14,70,12.50,10000
+1104,Filtro de Aceite Estándar,Sinofil,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega B-14,90,7.00,5000
+1105,Filtro de Aire,Advance,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega C-27,75,13.50,10000
+1106,Filtro de Cabina,Advance,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega C-27,60,11.50,10000
+1107,Filtro de Combustible (Gasolina),Advance,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega C-28,50,17.50,10000
+1108,Pastillas Delanteras Cerámica,Kashima,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega F-19,55,62.00,50000-100000
+1109,Pastillas Delanteras Carbón,Kashima,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega F-19,75,31.00,25000-50000
+1110,Discos de Freno Delanteros (Par),TRW,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega D-18,30,88.00,50000-100000
+1111,Discos de Freno Delanteros (Par),Kashima,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega D-18,30,70.00,25000-50000
+1112,Zapatas Posteriores (Juego),Kashima,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega F-20,40,40.00,25000-50000
+1113,Tambores de Freno (Par),TRW,Kia Soluto (18-24)|Hyundai Accent (18-24)|Kia Rio (18-24),1.4L,Bodega D-19,20,90.00,50000-100000
+1114,Filtro de Aceite Premium,Advance,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega B-15,60,13.00,10000
+1115,Filtro de Aceite Estándar,Sinofil,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega B-15,80,7.50,5000
+1116,Filtro de Aire,Advance,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega C-29,60,14.00,10000
+1117,Filtro de Cabina,Advance,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega C-29,50,12.00,10000
+1118,Filtro de Combustible (Gasolina),Advance,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega C-30,40,18.00,10000
+1119,Pastillas Delanteras Cerámica,Kashima,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega F-21,50,65.00,50000-100000
+1120,Pastillas Delanteras Carbón,Kashima,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega F-21,60,32.00,25000-50000
+1121,Pastillas Posteriores Cerámica,Kashima,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega F-22,40,58.00,50000-100000
+1122,Pastillas Posteriores Carbón,Kashima,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega F-22,50,29.00,25000-50000
+1123,Discos de Freno Delanteros (Par),TRW,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega D-20,25,90.00,50000-100000
+1124,Discos de Freno Delanteros (Par),Kashima,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega D-20,25,72.00,25000-50000
+1125,Discos de Freno Posteriores (Par),TRW,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega D-21,20,85.00,50000-100000
+1126,Discos de Freno Posteriores (Par),Kashima,Kia Stonic (18-24)|Hyundai Creta (17-22),1.4L/1.6L,Bodega D-21,20,68.00,25000-50000
+1127,Filtro de Aceite Premium,Advance,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega B-13,60,12.00,10000
+1128,Filtro de Aceite Estándar,Sinofil,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega B-13,80,6.50,5000
+1129,Filtro de Aire,Advance,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega C-25,70,12.50,10000
+1130,Filtro de Cabina,Advance,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega C-25,50,10.50,10000
+1131,Filtro de Combustible (Gasolina),Advance,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega C-26,40,16.00,10000
+1132,Pastillas Delanteras Cerámica,Kashima,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega F-23,50,58.00,50000-100000
+1133,Pastillas Delanteras Carbón,Kashima,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega F-23,70,29.00,25000-50000
+1134,Discos de Freno Delanteros (Par),TRW,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega D-22,25,78.00,50000-100000
+1135,Discos de Freno Delanteros (Par),Kashima,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega D-22,25,60.00,25000-50000
+1136,Zapatas Posteriores (Juego),Kashima,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega F-24,50,38.00,25000-50000
+1137,Tambores de Freno (Par),TRW,Kia Picanto (16-23)|Chevrolet Spark (16-23)|Hyundai Grand i10 (15-22),1.2L,Bodega D-23,25,85.00,50000-100000
+1138,Filtro de Aceite Premium,Advance,Chevrolet Aveo (08-15),1.6L,Bodega B-16,60,11.00,10000
+1139,Filtro de Aceite Estándar,Sinofil,Chevrolet Aveo (08-15),1.6L,Bodega B-16,100,6.00,5000
+1140,Filtro de Aire,Advance,Chevrolet Aveo (08-15),1.6L,Bodega C-31,80,12.00,10000
+1141,Filtro de Cabina,Advance,Chevrolet Aveo (08-15),1.6L,Bodega C-31,50,10.00,10000
+1142,Filtro de Combustible (Gasolina),Advance,Chevrolet Aveo (08-15),1.6L,Bodega C-32,50,15.00,10000
+1143,Pastillas Delanteras Cerámica,Kashima,Chevrolet Aveo (08-15),1.6L,Bodega F-25,50,50.00,50000-100000
+1144,Pastillas Delanteras Carbón,Kashima,Chevrolet Aveo (08-15),1.6L,Bodega F-25,80,25.00,25000-50000
+1145,Discos de Freno Delanteros (Par),TRW,Chevrolet Aveo (08-15),1.6L,Bodega D-24,30,70.00,50000-100000
+1146,Discos de Freno Delanteros (Par),Kashima,Chevrolet Aveo (08-15),1.6L,Bodega D-24,30,55.00,25000-50000
+1147,Zapatas Posteriores (Juego),Kashima,Chevrolet Aveo (08-15),1.6L,Bodega F-26,50,30.00,25000-50000
+1148,Tambores de Freno (Par),TRW,Chevrolet Aveo (08-15),1.6L,Bodega D-25,30,75.00,50000-100000
+1149,Filtro de Aceite Premium,Advance,Nissan Tiida (06-12),1.8L,Bodega B-17,50,12.00,10000
+1150,Filtro de Aceite Estándar,Sinofil,Nissan Tiida (06-12),1.8L,Bodega B-17,70,6.50,5000
+1151,Filtro de Aire,Advance,Nissan Tiida (06-12),1.8L,Bodega C-33,60,13.00,10000
+1152,Filtro de Cabina,Advance,Nissan Tiida (06-12),1.8L,Bodega C-33,40,11.00,10000
+1153,Filtro de Combustible (Gasolina),Advance,Nissan Tiida (06-12),1.8L,Bodega C-34,30,17.00,10000
+1154,Pastillas Delanteras Cerámica,Kashima,Nissan Tiida (06-12),1.8L,Bodega F-27,40,60.00,50000-100000
+1155,Pastillas Delanteras Carbón,Kashima,Nissan Tiida (06-12),1.8L,Bodega F-27,60,30.00,25000-50000
+1156,Discos de Freno Delanteros (Par),TRW,Nissan Tiida (06-1SAP),1.8L,Bodega D-26,20,85.00,50000-100000
+1157,Discos de Freno Delanteros (Par),Kashima,Nissan Tiida (06-12),1.8L,Bodega D-26,20,65.00,25000-50000
+1158,Zapatas Posteriores (Juego),Kashima,Nissan Tiida (06-12),1.8L,Bodega F-28,40,40.00,25000-50000
+1159,Tambores de Freno (Par),TRW,Nissan Tiida (06-12),1.8L,Bodega D-27,20,90.00,50000-100000
+1160,Filtro de Aceite Premium,Advance,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega B-18,70,13.50,10000
+1161,Filtro de Aceite Estándar,Sinofil,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega B-18,100,7.50,5000
+1162,Filtro de Aire,Advance,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega C-35,60,15.50,10000
+1163,Filtro de Cabina,Advance,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega C-35,50,12.50,10000
+1164,Filtro de Combustible (Gasolina),Advance,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega C-36,40,19.00,10000
+1165,Pastillas Delanteras Cerámica,Kashima,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega F-29,50,75.00,50000-100000
+1166,Pastillas Delanteras Carbón,Kashima,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega F-29,70,38.00,25000-50000
+1167,Pastillas Posteriores Cerámica,Kashima,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega F-30,40,65.00,50000-100000
+1168,Pastillas Posteriores Carbón,Kashima,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega F-30,60,32.00,25000-50000
+1169,Discos de Freno Delanteros (Par),TRW,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega D-28,25,110.00,50000-100000
+1170,Discos de Freno Delanteros (Par),Kashima,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega D-28,25,90.00,25000-50000
+1171,Discos de Freno Posteriores (Par),TRW,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega D-29,20,95.00,50000-100000
+1172,Discos de Freno Posteriores (Par),Kashima,Hyundai Tucson ix35 (10-16)|Kia Sportage R (10-16),2.0L,Bodega D-29,20,75.00,25000-50000
+1173,Filtro de Aceite Premium,Advance,Nissan Frontier (16-23),2.5L D,Bodega B-19,50,15.00,10000
+1174,Filtro de Aceite Estándar,Sinofil,Nissan Frontier (16-23),2.5L D,Bodega B-19,80,8.50,5000
+1175,Filtro de Aire,Advance,Nissan Frontier (16-23),2.5L D,Bodega C-37,60,16.00,10000
+1176,Filtro de Cabina,Advance,Nissan Frontier (16-23),2.5L D,Bodega C-37,40,13.00,10000
+1177,Filtro de Combustible (Diesel),Advance,Nissan Frontier (16-23),2.5L D,Bodega C-38,50,23.00,10000
+1178,Pastillas Delanteras Cerámica,Kashima,Nissan Frontier (16-23),2.5L D,Bodega F-31,45,80.00,50000-100000
+1179,Pastillas Delanteras Carbón,Kashima,Nissan Frontier (16-23),2.5L D,Bodega F-31,60,45.00,25000-50000
+1180,Pastillas Posteriores Cerámica,Kashima,Nissan Frontier (16-23),2.5L D,Bodega F-32,40,70.00,50000-100000
+1181,Pastillas Posteriores Carbón,Kashima,Nissan Frontier (16-23),2.5L D,Bodega F-32,50,35.00,25000-50000
+1182,Discos de Freno Delanteros (Par),TRW,Nissan Frontier (16-23),2.5L D,Bodega D-30,20,115.00,50000-100000
+1183,Discos de Freno Delanteros (Par),Kashima,Nissan Frontier (16-23),2.5L D,Bodega D-30,20,90.00,25000-50000
+1184,Discos de Freno Posteriores (Par),TRW,Nissan Frontier (16-23),2.5L D,Bodega D-31,15,105.00,50000-100000
+1185,Discos de Freno Posteriores (Par),Kashima,Nissan Frontier (16-23),2.5L D,Bodega D-31,15,85.00,25000-50000
+1186,Filtro de Aceite Premium,Advance,Nissan Sentra (14-19),1.8L,Bodega B-20,50,12.50,10000
+1187,Filtro de Aceite Estándar,Sinofil,Nissan Sentra (14-19),1.8L,Bodega B-20,70,7.00,5000
+1188,Filtro de Aire,Advance,Nissan Sentra (14-19),1.8L,Bodega C-39,60,14.00,10000
+1189,Filtro de Cabina,Advance,Nissan Sentra (14-19),1.8L,Bodega C-39,50,12.00,10000
+1190,Filtro de Combustible (Gasolina),Advance,Nissan Sentra (14-19),1.8L,Bodega C-40,40,18.00,10000
+1191,Pastillas Delanteras Cerámica,Kashima,Nissan Sentra (14-19),1.8L,Bodega F-33,50,65.00,50000-100000
+1192,Pastillas Delanteras Carbón,Kashima,Nissan Sentra (14-19),1.8L,Bodega F-33,70,33.00,25000-50000
+1193,Discos de Freno Delanteros (Par),TRW,Nissan Sentra (14-19),1.8L,Bodega D-32,20,90.00,50000-100000
+1194,Discos de Freno Delanteros (Par),Kashima,Nissan Sentra (14-19),1.8L,Bodega D-32,20,70.00,25000-50000
+1195,Zapatas Posteriores (Juego),Kashima,Nissan Sentra (14-19),1.8L,Bodega F-34,40,42.00,25000-50000
+1196,Tambores de Freno (Par),TRW,Nissan Sentra (14-19),1.8L,Bodega D-33,20,95.00,50000-100000
